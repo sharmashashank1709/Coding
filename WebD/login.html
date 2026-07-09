@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My first Web Site</title>
+    <link rel="stylesheet" href="styles.css">
+    
+    
+</head>
+<body>
+
+    <div>
+  <h2>Login</h2>
+  <form onsubmit="login(event)">
+    
+    <input text="name" id="name" placeholder="Enter your email..." required><br>
+    
+    <input type="password" id="password" placeholder="Enter your password..."><br>
+    
+    <!-- <button type="submit">singup</button> -->
+    <button type="submit">Login</button>
+
+  </form>
+</div>
+
+<script>
+function login(event) {
+  event.preventDefault(); // stop form refresh
+
+  let name = document.getElementById("email").value;
+
+  if (name == "shashank") {
+    window.location.href = "index.html";
+  } else {
+    alert("Invalid email");
+  }
+}
+</script>
+</body>
+</html>
